@@ -1,2 +1,15 @@
-# ai-music-master-free
-Free edition: measure and gently finish AI-made songs — loudness, true peak, tone presets tuned for Vietnamese singing, silence trim, soft limiting, honest before/after reports. Bilingual EN/VI. Pro edition on Agensi.
+# AI Music Master — Free Edition
+
+Measure and gently finish AI-made songs — loudness, true peak, tone presets tuned for Vietnamese singing, silence trim, soft limiting, honest before/after reports. Fully bilingual EN/VI.
+
+## Download
+
+Download `GITHUB-AI-MUSIC-MASTER-FREE-V1-0-0.zip` from this repository, unzip it, and follow the instructions inside the package.
+
+## Also on Agensi — free
+
+**AI Music Master Pro — Finish AI Songs for Release** is available free on Agensi, including the offline Python script and no-upload browser tool.
+
+## License
+
+MIT — see `LICENSE`.
