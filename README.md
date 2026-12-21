@@ -27,3 +27,8 @@ Tải `GITHUB-AI-MUSIC-MASTER-V1-1-17.zip` từ kho này, giải nén và làm t
 ## License / Giấy phép
 
 MIT — see `LICENSE` / xem `LICENSE`.
+
+## Guide / Hướng dẫn
+
+- **English:** All skills by Le Trung Dung on Agensi: https://www.agensi.io/creators/letrungdung
+- **Tiếng Việt:** Mọi skill của Lê Trung Dũng trên Agensi: https://www.agensi.io/creators/letrungdung
